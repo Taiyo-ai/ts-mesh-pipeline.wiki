@@ -2,7 +2,7 @@
   <img src="https://datavirtuality.com/wp-content/uploads/sites/2/2019/05/ETL-process_typo-1024x373.jpg">
 </div>
 
-# Welcome to the pt-mesh-pipeline WIKI Documentation!
+# Welcome to the ts-mesh-pipeline WIKI Documentation!
 
 This repository features a standard template used for writing data pipelines and for the submission of assignments. 
 The pipeline is divided into multiple steps: 
